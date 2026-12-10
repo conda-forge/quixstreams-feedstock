@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: quixstreams
-  version: "3.28.1"
+  version: "3.28.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/quixio/quix-streams/archive/v${{ version }}.tar.gz
-  sha256: c0053efd15b0c8e2d21635120fd0f83b185f93785810fc95d8032c70d57897e4
+  sha256: 72f4bf662ecdd3180666e696ac57e74519118344589737d5bf332dc7658733c4
 
 build:
   number: 0
